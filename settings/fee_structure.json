@@ -1,0 +1,37 @@
+{
+    "B.A.": {
+        "course": "B.A.",
+        "installments": {
+            "first": {
+                "various": 3600,
+                "tuition": 350,
+                "practical": 0,
+                "total": 3950
+            },
+            "second": {
+                "various": 2200,
+                "tuition": 350,
+                "practical": 0,
+                "total": 2550
+            },
+            "year_total": 6500
+        },
+        "detailed_heads": {
+            "Admission Fees": 500,
+            "Amalgamated Fund": 100,
+            "Library Development": 100,
+            "Home Examination": 200,
+            "Establishment Fund": 1000,
+            "Student Development": 250,
+            "College Development": 650,
+            "Cycle Stand": 100,
+            "Caution Money (Ref.)": 300,
+            "Seminar / Workshop": 0,
+            "Computer Maint.": 0,
+            "Physical Education": 300,
+            "Non Aided Staff Fund": 2200,
+            "Gym Development": 100,
+            "TOTAL": 5800
+        }
+    }
+}
